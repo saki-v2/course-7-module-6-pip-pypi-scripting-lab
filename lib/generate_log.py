@@ -1,8 +1,7 @@
 from datetime import datetime
 
 
-def generate_log():
-    log_data = ["User logged in", "User updated profile", "Report exported"]
+def generate_log(log_data):
     filename = f"log_{datetime.now().strftime('%Y%m%d')}.txt"
 
     with open(filename, "w") as file:
@@ -12,5 +11,6 @@ def generate_log():
     print(f"Log written to {filename}")
     return filename
 
+
 if __name__ == "__main__":
-    generate_log()
+    generate_log(["User logged in", "User updated profile", "Report exported"])
